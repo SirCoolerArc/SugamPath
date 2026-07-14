@@ -44,3 +44,15 @@ next-env.d.ts
 # cached extractions for dev iteration. Contain real PII reconstructed from
 # whatever the user uploaded; never commit.
 /scripts/cache/
+
+# personal interview-prep guide — helper document, not part of the product.
+# LaTeX source, compiled PDF, and all LaTeX build artifacts stay local.
+/Guide.tex
+/Guide.pdf
+/Guide.aux
+/Guide.log
+/Guide.out
+/Guide.toc
+/Guide.synctex.gz
+/Guide.fls
+/Guide.fdb_latexmk
